@@ -1,15 +1,18 @@
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:764?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Hougang%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:766?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:760?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:769?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Koto-ku%20%28Toyosu%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://80d28ffe-b740-43cf-afb5-ed81bc67ef44@109.66.98.234:443?flow=xtls-rprx-vision&fp=firefox&pbk=KgB6-yQIke7GAT3ff88xCnaiTRko2D3OteXtHGka4Sc&security=reality&sid=880a58547b9d2908&sni=0bc585t.nl14.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | FB202E
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=24c-48cf-8-de-d.vitaminp.ir&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#qoli_41
-vless://d482e657-ef11-45d1-8fc9-1533a26ae35a@156.226.168.118:56045?security=none&type=tcp#vless-2163662326
-vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@bcfac2g.pl4.hopnode.icu:443?fp=firefox&pbk=dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY&security=reality&serviceName=a3bc68a87656&sid=ed2826587d6cd9a7&sni=bcfac2g.pl4.hopnode.icu&type=grpc#vless-2157835632
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@47.251.252.188:443#shadowsocks-2160351806
-vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?host=d37bawnvqx75hf.cloudfront.net&path=%2Fyay&security=none&type=ws#vless-2165026346
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?allowInsecure=1&type=tcp#trojan-2165418811
-vless://66a442a6-7ad5-4152-a946-310728902292@109.66.98.204:443?fp=firefox&pbk=cc2DBdRHmoQWaND5HxZrvHIys81R2T3Jc_jJ6FIJBzA&security=reality&sid=9c698194d4fe48f4&sni=e82d71t.pl10.hopnode.icu&type=tcp#vless-2162838779
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.39.158.181:443#shadowsocks-2165991470
-vless://Nitro_Skybot@185.19.33.54:54000?path=%2F&security=none&type=ws#vless-2165941966
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?allowInsecure=1&type=tcp#trojan-2158697904
+vless://870b0f3f-fb1b-400c-98e9-49a5ea0e9188@ci.cloudof1.ir:2053?security=none&type=tcp#DE 🇩🇪 | @Raydikalx | 86A718
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?type=ws&host=d18hybc8il36ui.cloudfront.net&path=/zaya#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%AD
+vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@bcfac2g.pl4.fernpath.top:443?fp=firefox&pbk=dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY&security=reality&serviceName=a3bc68a87656&sid=ed2826587d6cd9a7&sni=bcfac2g.pl4.fernpath.top&spx=%2F&type=grpc#HK 🇭🇰 | @Raydikalx | FC45DD
+vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?host=dqui7e5fwurxg.cloudfront.net&path=%2Fhag&security=none&sni=aisplay.ais.co.th&type=ws#US 🇺🇸 | @Raydikalx | 945F82
+vless://eddc266f-3554-4a2a-b349-7d0d4e977e2f@82.24.145.177:443?flow=xtls-rprx-vision&fp=firefox&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&security=reality&sid=ade1cf236f098397&sni=6a64d6t.pl1.hopnode.icu&type=tcp#HK 🇭🇰 | @Raydikalx | 1369D1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.122.186.18:19999#US 🇺🇸 | @Raydikalx | D6D1DB
+vless://12a4595e-70f1-4bbe-8ae8-eae3363c4891@aisplay.ais.co.th:80?host=dz1wsoabehhmc.cloudfront.net&path=%2Fggf&security=none&type=ws#US 🇺🇸 | @Raydikalx | AF3971
+vless://90b92c89-a06d-4e83-8ea9-75f95bdb3824@84.75.64.147:443?flow=xtls-rprx-vision&fp=firefox&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&security=reality&sid=ade1cf236f098397&sni=6a64d6t.pl1.hopnode.icu&type=tcp#US 🇺🇸 | @Raydikalx | 25FD0A
+vless://1235431b-b6b8-4add-bff4-a6d71bcc4d71@159.138.131.122:443?flow=xtls-rprx-vision&fp=firefox&pbk=qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg&security=reality&sid=c11a9913&sni=dl.google.com&type=tcp#HK 🇭🇰 | @Raydikalx | EED9CC
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.158.197:18888#shadowsocks-2170934353
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.106:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2171542094
+vless://62fe4c8e-2620-478c-9c39-3d4e12848ff4@172.235.32.253:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA&security=reality&sid=ac184496&sni=itunes.apple.com&type=ws#vless-2041509423
+vless://1235431b-b6b8-4add-bff4-a6d71bcc4d71@159.138.41.30:443?flow=xtls-rprx-vision&fp=firefox&pbk=qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg&security=reality&sid=c11a9913&sni=dl.google.com&type=tcp#HK 🇭🇰 | @Raydikalx | E4BCAB
+vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?host=d37bawnvqx75hf.cloudfront.net&path=%2Fyay&security=none&sni=aisplay.ais.co.th&type=ws#US 🇺🇸 | @Raydikalx | 9F3447
+vless://62fe4c8e-2620-478c-9c39-3d4e12848ff4@172.235.32.253:443?fp=chrome&path=%2Fws&pbk=r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA&security=reality&sid=ac184496&sni=itunes.apple.com&type=ws#vless-2085330308
+vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@50.7.176.65:443?flow=xtls-rprx-vision&fp=chrome&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#@fastkanfig
+vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@smart2.khinikadze.com:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&sni=smart2.khinikadze.com#@VPsave
+vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@smart2.khinikadze.com:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#â‌‡ï¸ڈ91@oneclickvpnkeys
