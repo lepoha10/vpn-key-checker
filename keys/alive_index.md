@@ -4,10 +4,10 @@
 
 | Файл | Строк | Что это |
 |---|---|---|
-| `alive_keys.txt` | 10 | Работают сразу в Karing / sing-box. Основной файл. |
+| `alive_keys.txt` | 6 | Работают сразу в Karing / sing-box. Основной файл. |
 | `alive_keys_base64.txt` | 1 | То же в Base64 — для клиентов, ожидающих подписку в Base64. |
-| `alive_keys_fragment.txt` | 85 | Нужен включённый Fragment (TLS Fragment) в клиенте. |
-| `alive_keys_xray_only.txt` | 12 | Только Xray-клиенты (XHTTP и т.п.). Karing не поддерживает. |
-| `alive_report.txt` | 109 | Отчёт: выходной IP, задержка, UDP по каждому ключу. |
+| `alive_keys_fragment.txt` | 33 | Нужен включённый Fragment (TLS Fragment) в клиенте. |
+| `alive_keys_xray_only.txt` | 4 | Только Xray-клиенты (XHTTP и т.п.). Karing не поддерживает. |
+| `alive_report.txt` | 45 | Отчёт: выходной IP, задержка, UDP по каждому ключу. |
 
 Для Clash-файлов число строк больше числа ключей: один прокси занимает несколько строк.
